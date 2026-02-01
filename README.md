@@ -1,4 +1,4 @@
-# 🎓 Student Performance Detection App
+# 🎓Student Performance Detection App
 
 A Machine Learning web application that predicts a student’s final score and pass/fail status based on academic inputs. Built using **Python**, **Streamlit**, and **Linear Regression**.
 
@@ -13,7 +13,7 @@ A Machine Learning web application that predicts a student’s final score and p
 - Accessible from any browser
 
 
-## 🧠 Machine Learning Model
+## 🧠Machine Learning Model
 
 - Algorithm: Linear Regression
 - Input Features:
@@ -27,7 +27,7 @@ A Machine Learning web application that predicts a student’s final score and p
   - Pass / Fail decision
 
 
-## 🛠️ Tech Stack
+## 🛠️Tech Stack
 
 - Python
 - Streamlit
